@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Motion Studio | CSS Challenge</title>
+    <link rel="stylesheet" href="animation.css">
+</head>
+
+<body>
+    <header><a class="brand" href="flexbox.html">CSS <b>Challenge</b></a>
+        <nav><a href="flexbox.html">Flexbox</a><a href="grid.html">Grid</a><a class="active"
+                href="animation.html">Animation</a></nav>
+    </header>
+    <main>
+        <p class="eyebrow">TASK 03 / MOTION WITH PURPOSE</p>
+        <h1>Small moments.<br><em>Smooth interactions.</em></h1>
+        <p class="lead">A subtle motion study featuring a hover-responsive button, a softly lifting card, an animated
+            underline, and a gentle content reveal.</p>
+        <section class="hero">
+            <div class="copy"><small>INTERACTION 01</small>
+                <h2>Make the next step feel natural.</h2>
+                <p>Hover or focus the button to see a small lift, a soft shadow, and a sliding arrow. Motion gives
+                    feedback without interrupting the experience.</p><a class="button" href="#demos">Explore the details
+                    <span>→</span></a>
+            </div>
+            <div class="art" aria-hidden="true"><i class="orbit one"></i><i class="orbit two"></i><b>M</b><span
+                    class="spark s1">✦</span><span class="spark s2">✧</span></div>
+        </section>
+        <section class="demos" id="demos">
+            <article class="demo reveal">
+                <div class="icon">↗</div><small>INTERACTION 02</small>
+                <h3>Card lift</h3>
+                <p>Move your pointer over this card. A gentle transform and shadow make it feel responsive.</p>
+            </article>
+            <article class="demo reveal d1">
+                <div class="icon">⌁</div><small>INTERACTION 03</small>
+                <h3>Link underline</h3>
+                <p>Hover this <a class="under" href="#demos">animated link</a> to reveal its underline.</p>
+            </article>
+            <article class="demo reveal d2">
+                <div class="icon">✳</div><small>INTERACTION 04</small>
+                <h3>Soft reveal</h3>
+                <p>This content fades into place on page load using a short keyframe animation.</p>
+            </article>
+        </section>
+        <p class="note"><b>CSS motion in action:</b> <code>transition</code>, <code>transform</code>,
+            <code>box-shadow</code>, and <code>@keyframes</code>. Reduced-motion preferences are respected.</p>
+    </main>
+    <footer>CSS Challenge · Animation exercise</footer>
+</body>
+
+</html>
